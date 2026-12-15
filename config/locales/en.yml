@@ -207,7 +207,7 @@ en:
     index:
       # FindWay
       main_slogan: "My Projects"
-      title_1: "Asynchronous search and data platform. Built with Ruby on Rails, PostgreSQL, and Bootstrap."
+      title_1: "Cross-border asynchronous search engine designed for rapid discovery and crisis response."
       read_1: "Read more…"
       text_1: |
         FindWay is a globally oriented, asynchronous search and data platform designed to collect, index, and surface time-critical 
@@ -226,7 +226,7 @@ en:
                Features include dynamic plots, time series forecasting, linear regression, model-(ARIMA), and advanced ETL workflows. 
                Designed for policymakers, economists, and automotive analysts.
       #Social Network
-      title_3: "A social platform for sharing and discussing articles, built with Ruby on Rails and PostgreSQL."
+      title_3: "Polymorphic social engine with multi-level content modeling, nested topics, and interactive discussions."
       read_3: "Read more…"
       text_3: |
         The system supports user-generated posts, with full commenting functionality at multiple levels, including comments on posts and 
@@ -243,18 +243,18 @@ en:
         • Production-ready: Dockerized, reverse-proxied with Nginx, and secured with HTTPS via Let's Encrypt.
         • Role: Full cycle — from idea and design to infrastructure and deployment.
       #AI Moderation Engine
-      title_5: "Modular AI Content Moderation System for FindWay."
+      title_5: "Modular AI Content Moderation System for FindWay. 22-Multi-Engine"
       read_5: "Technical stack and architecture..."
       text_5: |
-         13-Model NLP Ensemble Architecture:
-         The moderation pipeline operates across four regional language contours (CIS, Europe, Baltics, West). Each contour deploys a dedicated 3-model stack: a semantic classifier, an obfuscation/slang detector, and a deep contextual model. A dedicated 13th model operates globally across all contours, specifically tuned for Human Trafficking and anti-exploitation pattern recognition.
+        22-Engine Multi-Engine NLP Architecture:
+        The moderation pipeline operates across seven regional language contours (Western European, Central & Eastern European, Baltic, CIS, Nordic, Balkan, and Caucasus). Each contour deploys a dedicated 3-engine stack: a base semantic classifier, a character/slang obfuscation detector, and a contextual filter. A dedicated global engine operates across all contours, specifically tuned for Human Trafficking and anti-exploitation pattern recognition.
 
-         Policy-Driven Hybrid Filtering:
-         Final classification authority belongs strictly to the policy layer. It correlates neural network scoring vectors with deterministic rules, categorizing content into Approved, Pending Review, or Blocked states to eliminate single-model failure points and minimize false positives.
+        Policy-Driven Decision Layer:
+        Final classification authority belongs strictly to the policy layer, decoupling ML inference from operational business logic. It correlates heterogeneous scoring vectors with deterministic rules, categorizing content into Approved, Pending Review, or Blocked states to eliminate single-model failure points and minimize false positives.
 
-         Dynamic & Adaptive Thresholds:
-         Sensitivity thresholds are evaluated independently per regional contour at runtime. Thresholds adapt dynamically based on textual noise, character obfuscation, contextual risk signals, and structural input anomalies.
-      title_6: "Computer Vision CNN Module for FindWay."
+        Calibrated & Adaptive Risk Thresholds:
+        Sensitivity thresholds are calibrated and evaluated independently per engine at runtime. Operating points adapt dynamically based on textual noise, character obfuscation, contextual risk signals, and structural input anomalies.
+      title_6: "CNN Computer Vision for FindWay."
       read_6: "Technical stack and architecture..." 
       text_6: |
         Module (YOLOv8, DINOv2, LoFTR, EfficientNet-B0, ArcFace, Multimodal Biometrics)

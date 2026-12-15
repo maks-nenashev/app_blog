@@ -130,3 +130,41 @@ transition: all 0.2s ease-in-out;
     background-color: #dc3545;
     color: #ffffff;
 }
+
+
+/* ==========================================================================
+   Глобальный фоновый водяной знак (Watermark)
+   ========================================================================== */
+
+body {
+  position: relative;
+  background-color: #f8f9fa; /* Базовый цвет фона всего приложения */
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed; /* Фиксирует знак по центру экрана при скролле */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  /* --- 1. РАЗМЕР ВАТЕРМАРКИ --- */
+  width: 950px;  /* Ширина контейнера (меняйте значения под нужный габарит) */
+  height: 950px; /* Высота контейнера */
+
+  /* --- 2. ИЗОБРАЖЕНИЕ И КАТАЛОГ (Asset Pipeline) --- */
+  /* Кавычки обязательны, иначе SassC выдает синтаксическую ошибку в production */
+  background-image: url('#{asset_path("watermark_logo.svg")}');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  /* --- 3. ПРОЗРАЧНОСТЬ И ВИЗУАЛЬНЫЕ ФИЛЬТРЫ --- */
+  opacity: 0.08; /* Градация: 0.05 (едва заметный) — 0.20 (четкий) — 1.0 (плотный) */
+  filter: brightness(1.0) contrast(1.0); /* brightness(1.3) — белая пелена, contrast(0.8) — мягкие края */
+
+  /* --- 4. КЛИКАБЕЛЬНОСТЬ И СЛОИ --- */
+  pointer-events: none; /* Пропуск кликов сквозь ватермарку на карточки и кнопки */
+  z-index: -1;          /* Размещение строго на заднем плане под DOM-деревом */
+}
