@@ -46,11 +46,16 @@
               <%= link_to article.title, article_path(article), class: "text-dark text-decoration-none" %>
             </h4>
 
-            <!-- Текст статьи -->
-            <p class="card-text">
-              <%= truncate(article.text, length: 150, separator: ' ') %>
-            </p>
+       <!-- Было: -->
+       <!--p class="card-text">
+            <%= truncate(article.text, length: 150, separator: ' ') %>
+       </p-->
 
+        <!-- Текст статьи -->
+       <p class="card-text"> <!-- Используем strip_tags для удаления HTML-тегов перед усечением текста -->
+            <%= truncate(strip_tags(article.text), length: 150, separator: ' ') %>
+       </p>
+           
             <!-- Действия -->
             <div class="d-flex gap-2">
               <% if policy(article).edit? %>
